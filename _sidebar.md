@@ -1,6 +1,0 @@
-* [Home](Home)
-* [Detailed Instructions](detailed_instructions/Detailed-Instructions)
-* [Environment setup](detailed_instructions/setup)
-* [YOLO training](detailed_instructions/training)
-* [Add objects](detailed_instructions/custom_objects)
-* [Camera calibration](detailed_instructions/calibration)
